@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\interfaces\\iusuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\interfaces\\iusuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\repositorio\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\repositorio\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|c:\\users\\guilh\\source\\repos\\nomedoprojeto\\nomedoprojeto\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BF742873-3650-48EF-9E6D-3E05B6450612}|NomeDoProjeto\\NomeDoProjeto.csproj|solutionrelative:nomedoprojeto\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "NomeDoProjeto\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-03T01:14:11.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NomeDoProjeto\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBkAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T01:11:44.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Views\\Usuario\\Login.cshtml",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Views\\Usuario\\Login.cshtml",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Views\\Usuario\\Login.cshtml",
+              "RelativeToolTip": "NomeDoProjeto\\Views\\Usuario\\Login.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T01:10:55.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "NomeDoProjeto\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T01:00:04.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Program.cs",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Program.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Program.cs",
+              "RelativeToolTip": "NomeDoProjeto\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T00:47:14.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IUsuarioRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Interfaces\\IUsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Interfaces\\IUsuarioRepositorio.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Interfaces\\IUsuarioRepositorio.cs",
+              "RelativeToolTip": "NomeDoProjeto\\Interfaces\\IUsuarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T00:41:39.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Repositorio\\UsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Repositorio\\UsuarioRepositorio.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Repositorio\\UsuarioRepositorio.cs",
+              "RelativeToolTip": "NomeDoProjeto\\Repositorio\\UsuarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T00:36:41.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "NomeDoProjeto\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T00:20:34.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\appsettings.json",
+              "RelativeDocumentMoniker": "NomeDoProjeto\\appsettings.json",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\NomeDoProjeto\\NomeDoProjeto\\appsettings.json",
+              "RelativeToolTip": "NomeDoProjeto\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-03T00:16:44.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
